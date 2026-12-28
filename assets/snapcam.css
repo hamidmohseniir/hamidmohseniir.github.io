@@ -380,3 +380,133 @@ dialog.lightbox::backdrop{background:rgba(15,23,42,.55);backdrop-filter:blur(6px
   .road,.download{padding:28px 24px}
   .shot-tall{height:230px}.shot-mid{height:200px}
 }
+
+/* ---------- Realistic device mockups (screenshots as device screens) ---------- */
+/* Hero laptop */
+.hero-visual{padding-bottom:78px}
+.laptop{position:relative;filter:drop-shadow(0 30px 44px rgba(15,23,42,.18))}
+.laptop-screen{
+  position:relative;background:linear-gradient(160deg,#334155,#0F172A);
+  border-radius:22px 22px 8px 8px;padding:13px 13px 17px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.laptop-screen::before{
+  content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);
+  width:7px;height:7px;border-radius:50%;z-index:2;
+  background:radial-gradient(circle at 35% 35%,#7DD3FC,#1E293B 70%);
+  box-shadow:0 0 0 2px rgba(255,255,255,.08);
+}
+.laptop-screen::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;
+  background:linear-gradient(115deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,0) 34%);
+}
+.laptop .window{border:none;border-radius:9px;box-shadow:none}
+.laptop-base{
+  position:relative;height:24px;width:109%;margin-inline:-4.5%;
+  background:linear-gradient(180deg,#F1F5F9 0%,#CBD5E1 55%,#94A3B8 100%);
+  clip-path:polygon(3.5% 0,96.5% 0,100% 78%,98.5% 100%,1.5% 100%,0 78%);
+  border-radius:0 0 18px 18px;
+}
+.laptop-base span{
+  position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:17%;height:6px;border-radius:0 0 10px 10px;background:rgba(100,116,139,.45);
+}
+/* Hero phone: side buttons + glass */
+.phone{background:linear-gradient(150deg,#334155,#0F172A);box-shadow:0 28px 56px rgba(15,23,42,.30),0 8px 20px rgba(5,150,105,.18),inset 0 0 0 1px rgba(255,255,255,.16)}
+.phone::before,.phone::after{
+  content:"";position:absolute;inset-inline-end:-3px;width:3px;border-radius:3px;
+  background:#475569;
+}
+.phone::before{top:96px;height:58px}
+.phone::after{top:166px;height:36px}
+.phone-screen::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 38%);
+}
+
+/* Device components used in bento + gallery */
+.device-laptop{display:block;position:relative;width:100%}
+.device-laptop .device-screen{
+  display:block;position:relative;background:linear-gradient(160deg,#334155,#0F172A);
+  border-radius:18px 18px 6px 6px;padding:10px 10px 14px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 18px 36px rgba(15,23,42,.16);
+}
+.device-laptop .device-screen::before{
+  content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);
+  width:6px;height:6px;border-radius:50%;z-index:2;
+  background:radial-gradient(circle at 35% 35%,#7DD3FC,#1E293B 70%);
+}
+.device-laptop .device-screen::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;
+  background:linear-gradient(115deg,rgba(255,255,255,.12) 0%,rgba(255,255,255,0) 34%);
+}
+.device-laptop .device-screen img{
+  width:100%;aspect-ratio:1400/1080;object-fit:cover;border:none!important;border-radius:6px!important;
+  box-shadow:none!important;background:#fff;
+}
+.device-laptop.device-tray .device-screen img{object-fit:contain}
+.device-laptop .device-base{
+  display:block;position:relative;height:17px;width:108%;margin-inline:-4%;
+  background:linear-gradient(180deg,#F1F5F9 0%,#CBD5E1 55%,#94A3B8 100%);
+  clip-path:polygon(3.5% 0,96.5% 0,100% 78%,98.5% 100%,1.5% 100%,0 78%);
+  border-radius:0 0 14px 14px;
+}
+.device-laptop .device-base::before{
+  content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:17%;height:5px;border-radius:0 0 9px 9px;background:rgba(100,116,139,.45);
+}
+.device-phone{
+  display:block;position:relative;width:min(196px,84%);margin-inline:auto;
+  background:linear-gradient(150deg,#334155,#0F172A);
+  border-radius:34px;padding:8px;
+  box-shadow:0 24px 44px rgba(15,23,42,.24),inset 0 0 0 1px rgba(255,255,255,.16);
+}
+.device-phone::before,.device-phone::after{
+  content:"";position:absolute;inset-inline-end:-3px;width:3px;border-radius:3px;background:#475569;
+}
+.device-phone::before{top:88px;height:54px}
+.device-phone::after{top:152px;height:34px}
+.device-phone .device-screen{
+  display:block;position:relative;border-radius:27px;overflow:hidden;background:#fff;
+}
+.device-phone .device-screen::before{
+  content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);
+  width:58px;height:16px;border-radius:999px;background:#0F172A;z-index:2;
+}
+.device-phone .device-screen::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 38%);
+}
+.device-phone .device-screen img{
+  width:100%;aspect-ratio:520/1179;object-fit:cover;border:none!important;border-radius:0!important;
+  box-shadow:none!important;
+}
+
+/* Bento: let devices sit naturally instead of cropped shots */
+.bento-card .shot{height:auto;overflow:visible;padding:26px 26px 24px}
+.bento-card .shot .device-laptop{max-width:640px;margin-inline:auto}
+.bento-card .shot-phone{display:block}
+.bento-card .shot-phone .device-phone{width:min(172px,78%)}
+.shot-tall,.shot-mid{height:auto}
+
+/* Gallery frames hold devices */
+.shot-card .frame{padding:22px 24px 20px}
+.gallery.win .shot-card .frame{padding-inline:30px}
+.gallery.and .shot-card .frame{padding:22px 14px 20px}
+.gallery.and .device-phone{width:min(178px,92%)}
+.shot-card img{border:none}
+
+@media (max-width:1020px){
+  .hero-visual{padding-bottom:72px}
+}
+@media (max-width:640px){
+  .hero-visual{padding-bottom:60px}
+  .laptop-screen{padding:9px 9px 12px;border-radius:16px 16px 6px 6px}
+  .laptop-base{height:17px}
+  .bento-card .shot{padding:20px 18px 18px}
+  .gallery.win .shot-card .frame{padding:18px 22px 16px}
+  .device-laptop .device-screen{padding:8px 8px 11px;border-radius:14px 14px 5px 5px}
+  .device-laptop .device-base{height:13px}
+  .device-phone{border-radius:28px;padding:7px}
+  .device-phone .device-screen{border-radius:22px}
+}
